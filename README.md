@@ -14,8 +14,11 @@ U každého vybavení evidujeme:
 Výsledná cena za zapůjčení se počítá u jednotlivých druhů vybavení odlišně.
 
 | Druh vybavení | Výpočet ceny |
+
 | Jízdní kolo | Cena za den * počet dní |
+
 | Lyže | Cena za den * počet dní + jednorázový servisní poplatek 150 Kč |
+
 | Paddleboard | Cena za den * počet dní, při zapůjčení na 5 a více dní sleva 20 % z celkové ceny |
 
 Požadavky na aplikaci
